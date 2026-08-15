@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aira ♡</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f6f3ff;
+  font-family: Arial, sans-serif;
+}
+.container {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+}
+h1 {
+  color: #29223d;
+  margin-bottom: 8px;
+}
+p {
+  color: #817995;
+}
+a {
+  display: block;
+  text-decoration: none;
+  background: white;
+  color: #29223d;
+  padding: 17px;
+  margin: 20px 0;
+  border-radius: 15px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px rgba(70,50,100,.08);
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Aira ♡</h1>
+  <p>my little corner ✦</p>
+
+  <a href="https://whatsapp.com/channel/0029VbDimMXGehEGc9Y3Hg0m" target="_blank">
+    🟢 Saluran WhatsApp
+  </a>
+</div>
+
+</body>
+</html>
